@@ -1,0 +1,9 @@
+import speech_recognition 
+import requests
+import pyttsx3
+import os
+import webbrowsers (it is in-built in python)
+import whisper 
+import pyaudio
+import pocketsphinx
+
